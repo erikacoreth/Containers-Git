@@ -1,5 +1,4 @@
-#Erika Coreth Create Function week 1
+#Erika Coreth edited python file
 
-def triplen(n):
-    return n * 3
-
+Def doublen(n):
+	return n * 2
